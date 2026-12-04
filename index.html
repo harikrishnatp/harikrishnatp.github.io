@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Harikrishna T P, backend and AI engineer</title>
+  <meta name="description" content="Harikrishna T P is a final-year computer science student at Amrita who builds LLM agents, MCP servers and live speech pipelines in Python, and contributes to Wikimedia open source." />
+  <meta name="theme-color" content="#0b1722" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harikrishna T P, backend and AI engineer" />
+  <meta property="og:description" content="LLM agents, MCP servers and Wikimedia open source, built in Python." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <!-- Shared mark: two slanted bars and a rising crossbar. Used by the logo and the static fallback;
+       the 3D scene extrudes the same shapes. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-bars" x1="0" y1="0" x2="0.3" y2="1">
+        <stop offset="0" stop-color="#eef6fc" /><stop offset="1" stop-color="#a8cbe6" />
+      </linearGradient>
+      <linearGradient id="g-cross" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#2c6a97" /><stop offset="1" stop-color="#8dc0e6" />
+      </linearGradient>
+    </defs>
+    <symbol id="mark" viewBox="0 0 96 112">
+      <path class="m-c" d="M30 68.8 L70 56 L70 39.2 L30 52 Z" />
+      <path class="m-b" d="M4 108 L26 108 L42 4 L20 4 Z M58 108 L80 108 L96 4 L74 4 Z" />
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="bg" aria-hidden="true"><div class="bg-band"></div></div>
+  <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="nav-home" href="#top">
+      <svg class="nav-mark" viewBox="0 0 96 112" width="22" height="26" aria-hidden="true"><use href="#mark" /></svg>
+      <span>Harikrishna T P</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Projects</a>
+      <a href="#open-source">Open source</a>
+      <a href="#approach">How I work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-small nav-cta" href="mailto:tpharikrishna5@gmail.com">Email me</a>
+    <button class="nav-menu" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="nav-menu-lines" aria-hidden="true"></span><span class="sr-only">Open menu</span>
+    </button>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#work">Projects</a>
+      <a href="#open-source">Open source</a>
+      <a href="#approach">How I work</a>
+      <a href="#recognition">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero" data-scene="hero">
+      <div class="container hero-inner">
+        <h1 class="display">I'm Harikrishna, a backend and AI engineer.</h1>
+        <p class="lede">
+          I build LLM agents, MCP servers and live speech pipelines in Python. I'm in my final year of
+          computer science at Amrita Vishwa Vidyapeetham, and I've been contributing to Wikimedia open
+          source for over a year.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary btn-large" href="#work">View my projects</a>
+          <a class="btn btn-secondary btn-large" href="mailto:tpharikrishna5@gmail.com">Email me</a>
+        </div>
+        <p class="hero-proof">
+          Won first place among 1,000+ teams at the Zenith National Hackathon, and first place at the
+          NitroStack × MCP To The Moon Hackathon.
+        </p>
+      </div>
+
+      <!-- Static mark: shown on low-end devices, with reduced motion, without WebGL, and until the 3D scene is ready. -->
+      <div class="hero-fallback" data-mark-slot="hero" aria-hidden="true">
+        <svg viewBox="-4 -4 118 132">
+          <g>
+            <use href="#mark" width="96" height="112" x="12.6" y="9.9" style="--mb:#0a1622;--mc:#0b1a28" />
+            <use href="#mark" width="96" height="112" x="10.8" y="8.5" style="--mb:#0c1b29;--mc:#0e2233" />
+            <use href="#mark" width="96" height="112" x="9" y="7.1" style="--mb:#0f2131;--mc:#112a3f" />
+            <use href="#mark" width="96" height="112" x="7.2" y="5.7" style="--mb:#12283a;--mc:#15334c" />
+            <use href="#mark" width="96" height="112" x="5.4" y="4.2" style="--mb:#163045;--mc:#193d5a" />
+            <use href="#mark" width="96" height="112" x="3.6" y="2.8" style="--mb:#1a3850;--mc:#1e4768" />
+            <use href="#mark" width="96" height="112" x="1.8" y="1.4" style="--mb:#1f415c;--mc:#235277" />
+          </g>
+          <use class="fb-front" href="#mark" width="96" height="112" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section id="intro" class="intro section" data-scene="intro">
+      <div class="container intro-inner">
+        <div class="mark-slot" data-mark-slot="intro" aria-hidden="true"></div>
+        <div class="intro-copy">
+          <h2 class="h2">Most of what I work on has to respond while someone waits.</h2>
+          <p class="body-large">
+            That might be a voice agent running a live interview, an avatar teacher that switches language
+            mid-sentence, or an AI client that starts a circuit simulation and expects it to stop cleanly
+            when asked.
+          </p>
+          <p class="body-large">
+            I'm strongest behind the API: FastAPI services, LangGraph agents, Redis Streams, FastMCP servers,
+            and data pipelines in Polars and SPARQL.
+          </p>
+          <dl class="facts">
+            <div><dt>Studying</dt><dd>B.Tech in Computer Science at Amrita Vishwa Vidyapeetham, Amritapuri, 2023 to 2027</dd></div>
+            <div><dt>Looking for</dt><dd>Full-time roles from 2027, and internships, anywhere in India or remote</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="work" class="work section" data-scene="work">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Projects</h2>
+          <a class="text-link" href="https://github.com/harikrishnatp?tab=repositories" target="_blank" rel="noopener">Browse all my repositories</a>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <a class="project-link" href="https://github.com/hrideshmg/Alex" target="_blank" rel="noopener">
+              <div class="project-media">
+                <img src="/covers/alex.svg" alt="" width="600" height="400" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-head">
+                <h3>Alex</h3>
+                <span class="year">2026</span>
+              </div>
+            </a>
+            <p class="award">First place among 1,000+ teams, Zenith National Hackathon</p>
+            <p>An AI interviewer for first-round screening. It scores each skill on evidence and cites the transcript lines behind every score.</p>
+            <p><strong>My part:</strong> the scraper that collects a candidate's data from the links in their resume, and a Gemini system that picks out niche signals such as open-source work, hackathon wins, GSoC and LFX.</p>
+            <p class="stack">Python, Gemini, LangGraph, Redis Streams, LiveKit</p>
+          </article>
+
+          <article class="project">
+            <a class="project-link" href="https://github.com/kitlord/Simulation-MCP" target="_blank" rel="noopener">
+              <div class="project-media">
+                <img src="/covers/simulation-mcp.svg" alt="" width="600" height="400" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-head">
+                <h3>Simulation MCP</h3>
+                <span class="year">2026</span>
+              </div>
+            </a>
+            <p class="award">First place, NitroStack × MCP To The Moon Hackathon</p>
+            <p>An MCP server that gives any AI client access to engineering simulators: OpenFOAM, ngspice, FreeCAD and Open Babel.</p>
+            <p><strong>My part:</strong> I pitched the idea, then built the ngspice module end to end, with durable jobs, process-group cancellation, a bounded waveform parser, and operating-point, DC, AC, transient and noise analyses.</p>
+            <p class="stack">Python, FastMCP, ngspice, TypeScript</p>
+          </article>
+
+          <article class="project">
+            <a class="project-link" href="https://github.com/harikrishnatp/Vidya" target="_blank" rel="noopener">
+              <div class="project-media">
+                <img src="/covers/vidya.svg" alt="" width="600" height="400" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-head">
+                <h3>Vidya</h3>
+                <span class="year">2025</span>
+              </div>
+            </a>
+            <p class="award">Consolation Prize, National OLabs Hackathon</p>
+            <p>An animated AI teacher for OLabs that switches language mid-conversation, with live multilingual speech-to-text and text-to-speech over WebSockets.</p>
+            <p><strong>How it works:</strong> a Python scraper feeds the model better context, and one backend spans Gemini, Groq and Azure, so the lesson keeps going if a provider is down.</p>
+            <p class="stack">Python, WebSockets, Gemini, Groq, Azure</p>
+          </article>
+
+          <article class="project">
+            <a class="project-link" href="https://github.com/harikrishnatp/Scribble" target="_blank" rel="noopener">
+              <div class="project-media">
+                <img src="/covers/scribble.svg" alt="" width="600" height="400" loading="lazy" decoding="async" />
+              </div>
+              <div class="project-head">
+                <h3>Scribble</h3>
+                <span class="year">2025</span>
+              </div>
+            </a>
+            <p>Turns YouTube playlists into courses, with AI quizzes, smart notes, assignments and progress tracking.</p>
+            <p><strong>My part:</strong> the AI quiz generator, the AI notes feature and the dashboard UI improvements.</p>
+            <p class="stack">Next.js 15, TypeScript, Gemini</p>
+          </article>
+        </div>
+
+        <h3 class="h3 more-title">Other projects</h3>
+        <ul class="more">
+          <li>
+            <a href="https://github.com/ItsAbhinavM/ML-Scaler" target="_blank" rel="noopener">ML-Scaler</a>
+            <p>Autoscaling ML model serving on Kubernetes. I had two PRs merged: the implementation and its monitoring graphs.</p>
+          </li>
+          <li>
+            <a href="https://github.com/hrideshmg/SP1D3R" target="_blank" rel="noopener">SP1D3R</a>
+            <p>A web crawler and search engine from an amFOSS hackathon. I added the crawler.</p>
+          </li>
+          <li>
+            <a href="https://github.com/harikrishnatp/ascii_video_player" target="_blank" rel="noopener">ascii_video_player</a>
+            <p>Plays any local or online video as ASCII art in the terminal, written in C with libav.</p>
+          </li>
+          <li>
+            <span class="more-name">KMRL-Docusense</span>
+            <p>A team project on document ingestion and summarisation. My merged PR added the ingestion and summarisation pipeline.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Open source -->
+    <section id="open-source" class="oss section" data-scene="open-source">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Open source</h2>
+        </div>
+        <p class="body-large oss-intro">
+          I've had 15+ pull requests merged, most of them in the Wikimedia ecosystem: fixes to tools that
+          editors use every day, and a game of my own on Toolforge.
+        </p>
+
+        <ol class="log" aria-label="Merged contributions, newest first">
+          <li>
+            <time class="log-when">Jan–Feb 2026</time>
+            <div class="log-body">
+              <h3><a href="https://github.com/harikrishnatp/wikidata-game-archive" target="_blank" rel="noopener">Wikidata Distributed Game</a></h3>
+              <p>UI bug fixes, duplicate-game prevention, image filtering through the MediaWiki API instead of regex, per-item Wikipedia links, and an overlay that logs you back in and resumes when a session expires.</p>
+            </div>
+            <span class="log-count">7 PRs</span>
+          </li>
+          <li>
+            <time class="log-when">Jan 2026</time>
+            <div class="log-body">
+              <h3>wikicode, the code behind Pi bot</h3>
+              <p>A regex that strips distracting brackets.</p>
+            </div>
+            <span class="log-count"></span>
+          </li>
+          <li>
+            <time class="log-when">Nov 2025</time>
+            <div class="log-body">
+              <h3><a href="https://github.com/scribe-org/Scribe-Data" target="_blank" rel="noopener">Scribe-Data</a></h3>
+              <p>Moved data extraction from static dumps to live SPARQL queries on the Wikidata Query Service, so the data stays fresh and needs less storage. I also fixed a version-comparison bug and the <code>get</code> command's behaviour.</p>
+            </div>
+            <span class="log-count">4 PRs</span>
+          </li>
+          <li>
+            <time class="log-when">Jul 2025</time>
+            <div class="log-body">
+              <h3>Community Activity Alerts</h3>
+              <p>Migrated the pipeline from Pandas to Polars to fix memory bottlenecks on large Wikimedia edit streams.</p>
+            </div>
+            <span class="log-count"></span>
+          </li>
+          <li>
+            <time class="log-when">Nov 2024</time>
+            <div class="log-body">
+              <h3>amFOSS root</h3>
+              <p>A streaks feature for the club's platform.</p>
+            </div>
+            <span class="log-count"></span>
+          </li>
+        </ol>
+
+        <div class="oss-more">
+          <div>
+            <h3 class="h3">A tool of my own</h3>
+            <p>
+              <a class="text-link" href="https://toolsadmin.wikimedia.org/tools/id/unique-discovery-site" target="_blank" rel="noopener">Pick the Discovery Site</a>
+              is a game on Toolforge that turns discovery-site constraint violations on astronomical objects
+              in Wikidata into quick fixes.
+            </p>
+          </div>
+          <div>
+            <h3 class="h3">Community and mentoring</h3>
+            <p>
+              At amFOSS, Amrita's open-source club, I mentored 10+ juniors, spearheaded the formal
+              amFOSS–Wikimedia Foundation partnership, and organised workshops and Hacktoberfest events.
+              I attended bi-weekly technical syncs with Wikimedia project maintainers and other contributors.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I work -->
+    <section id="approach" class="approach section" data-scene="approach">
+      <div class="container approach-grid">
+        <div class="approach-head">
+          <h2 class="h2">How I work</h2>
+        </div>
+
+        <div class="mark-slot mark-slot--approach" data-mark-slot="approach" aria-hidden="true"></div>
+
+        <div class="approach-side">
+          <p class="body-large">
+            I'm Python-first and backend-heavy. I can work in React and Next.js, but I'm at my best
+            behind the API: services, agents, queues and the data underneath.
+          </p>
+
+          <div class="acc" data-accordion>
+            <div class="acc-item is-open">
+              <h3>
+                <button class="acc-btn" type="button" aria-expanded="true" aria-controls="acc-1" id="acc-1-btn">Backend and APIs</button>
+              </h3>
+              <div class="acc-panel" id="acc-1" role="region" aria-labelledby="acc-1-btn">
+                <div>
+                  <p>Python services in FastAPI, Flask or Django, with Redis and Redis Streams for queues and fan-out, packaged with Docker on Linux.</p>
+                  <p class="acc-meta">Used in Alex and Vidya.</p>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h3>
+                <button class="acc-btn" type="button" aria-expanded="false" aria-controls="acc-2" id="acc-2-btn">AI agents and MCP servers</button>
+              </h3>
+              <div class="acc-panel" id="acc-2" role="region" aria-labelledby="acc-2-btn">
+                <div>
+                  <p>LangGraph agents, LLM backends that fail over between Gemini, Groq and Azure, and MCP servers on FastMCP that are safe to hand to any AI client.</p>
+                  <p class="acc-meta">Used in Simulation MCP, Alex and Vidya.</p>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h3>
+                <button class="acc-btn" type="button" aria-expanded="false" aria-controls="acc-3" id="acc-3-btn">Live systems and data pipelines</button>
+              </h3>
+              <div class="acc-panel" id="acc-3" role="region" aria-labelledby="acc-3-btn">
+                <div>
+                  <p>WebSockets and live speech pipelines, plus data work in Polars and SPARQL for when Pandas runs out of memory or the dumps go stale.</p>
+                  <p class="acc-meta">Used in Vidya, Community Activity Alerts and Scribe-Data.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="also-know">I'm also comfortable with C++, Java, C, SQL and MySQL, Node.js, TypeScript, React, Next.js, PHP, Rust and the basics of Kubernetes.</p>
+          <a class="btn btn-secondary" href="https://github.com/harikrishnatp" target="_blank" rel="noopener">Open my GitHub profile</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="recognition" class="awards section" data-scene="recognition">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Awards and recognition</h2>
+        </div>
+        <ul class="award-list">
+          <li><h3>First place among 1,000+ teams</h3><p>Zenith National Hackathon, with Alex and Team H.A.S.H. 32 teams reached the final.</p></li>
+          <li><h3>First place</h3><p>NitroStack × MCP To The Moon Hackathon at Amrita, with Simulation MCP, 2026.</p></li>
+          <li><h3>Consolation Prize</h3><p>National OLabs Hackathon, with Vidya and Team Sambar Scripters, August 2025.</p></li>
+          <li><h3>Funded three years running</h3><p>Indic Wikimedia Hackathon: Kochi 2024, Kochi 2025 and Hyderabad 2026.</p></li>
+          <li><h3>Selected participant</h3><p>Train the Trainer 2026, run by IIIT Hyderabad and Open Knowledge Initiatives, July 2026.</p></li>
+          <li><h3>Rajya Puraskar</h3><p>The Governor's Scout Award, the highest state-level scouting honour.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section" data-scene="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <h2 class="h2 contact-title">I'm looking for full-time roles and internships.</h2>
+          <p class="body-large">
+            I graduate in 2027. I'm interested in backend, AI or backend-heavy full-stack work, anywhere in
+            India or remote.
+          </p>
+          <a class="contact-email" href="mailto:tpharikrishna5@gmail.com">tpharikrishna5@gmail.com</a>
+          <div class="actions">
+            <a class="btn btn-primary btn-large" href="mailto:tpharikrishna5@gmail.com">Email me</a>
+            <a class="btn btn-secondary btn-large" href="https://github.com/harikrishnatp" target="_blank" rel="noopener">View GitHub profile</a>
+            <a class="btn btn-secondary btn-large" href="https://www.linkedin.com/in/harikrishnatp" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          </div>
+        </div>
+        <div class="mark-slot" data-mark-slot="contact" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Harikrishna T P</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://github.com/harikrishnatp" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/harikrishnatp" target="_blank" rel="noopener">LinkedIn</a>
+        <button type="button" class="footer-button" data-motion-toggle hidden>Turn off 3D</button>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

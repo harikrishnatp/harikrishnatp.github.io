@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-label="Illustration: a video playlist turning into a quiz">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12263a"/><stop offset="1" stop-color="#0b1722"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d2f0"/><stop offset="1" stop-color="#2c6a97"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+
+  <rect x="56" y="74" width="232" height="140" rx="14" fill="#0f1e2c" stroke="#ffffff" stroke-opacity="0.1"/>
+  <circle cx="172" cy="138" r="26" fill="url(#acc)"/>
+  <path d="M164 126 L186 138 L164 150 Z" fill="#0b1722"/>
+  <rect x="76" y="192" width="192" height="4" rx="2" fill="#ffffff" opacity="0.12"/>
+  <rect x="76" y="192" width="118" height="4" rx="2" fill="#6aa9d8"/>
+  <g transform="translate(56 234)"><rect width="54" height="26" rx="5" fill="#1a3044"/><rect x="66" y="6" width="150" height="6" rx="3" fill="#ffffff" opacity="0.22"/><rect x="66" y="16" width="90" height="5" rx="2.5" fill="#ffffff" opacity="0.1"/><rect x="0" y="0" width="54" height="26" rx="5" fill="none" stroke="#6aa9d8"/></g><g transform="translate(56 268)"><rect width="54" height="26" rx="5" fill="#1a3044"/><rect x="66" y="6" width="124" height="6" rx="3" fill="#ffffff" opacity="0.22"/><rect x="66" y="16" width="76" height="5" rx="2.5" fill="#ffffff" opacity="0.1"/></g><g transform="translate(56 302)"><rect width="54" height="26" rx="5" fill="#1a3044"/><rect x="66" y="6" width="98" height="6" rx="3" fill="#ffffff" opacity="0.22"/><rect x="66" y="16" width="62" height="5" rx="2.5" fill="#ffffff" opacity="0.1"/></g>
+  <path d="M306 200 H346 M336 190 L346 200 L336 210" stroke="#6aa9d8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="364" y="74" width="190" height="262" rx="16" fill="#0f1e2c" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="384" y="104" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#7d93a8">Question 3 of 8</text>
+  <rect x="384" y="118" width="150" height="8" rx="4" fill="#ffffff" opacity="0.3"/>
+  <rect x="384" y="134" width="110" height="8" rx="4" fill="#ffffff" opacity="0.3"/>
+  <g transform="translate(384 164)"><rect width="150" height="30" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.12"/><circle cx="16" cy="15" r="6" fill="none" stroke="#7d93a8"/><rect x="32" y="12" width="86" height="6" rx="3" fill="#ffffff" opacity="0.2"/></g><g transform="translate(384 204)"><rect width="150" height="30" rx="8" fill="#173e59" stroke="#6aa9d8" stroke-opacity="1"/><circle cx="16" cy="15" r="6" fill="#6aa9d8" stroke="#6aa9d8"/><path d="M13 15 l2.2 2.2 L19.5 12.5" stroke="#0b1722" stroke-width="1.8" fill="none"/><rect x="32" y="12" width="77" height="6" rx="3" fill="#ffffff" opacity="0.7"/></g><g transform="translate(384 244)"><rect width="150" height="30" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.12"/><circle cx="16" cy="15" r="6" fill="none" stroke="#7d93a8"/><rect x="32" y="12" width="68" height="6" rx="3" fill="#ffffff" opacity="0.2"/></g><g transform="translate(384 284)"><rect width="150" height="30" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.12"/><circle cx="16" cy="15" r="6" fill="none" stroke="#7d93a8"/><rect x="32" y="12" width="59" height="6" rx="3" fill="#ffffff" opacity="0.2"/></g>
+</svg>
